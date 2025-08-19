@@ -1,4 +1,4 @@
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +6,7 @@
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Body */
+
 body {
   background: linear-gradient(135deg, #412163, #627594 );
   min-height: 100vh;
@@ -16,7 +16,6 @@ body {
   color: #333;
 }
 
-/* Quiz Container */
 #quiz_container {
   background: #fff;
   padding: 30px;
@@ -28,19 +27,19 @@ body {
   /* animation: fadeIn 0.5s ease-in-out; */
 }
 
-/* Hidden Utility */
+
 .hidden {
   display: none;
 }
 
-/* Question */
+
 #question-text {
   font-size: 1.4rem;
   margin-bottom: 20px;
   color: #222;
 }
 
-/* Choices */
+
 #choice-list {
   list-style: none;
   margin-bottom: 20px;
@@ -60,7 +59,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* Buttons */
+
 button {
   background: #2575fc;
   color: #fff;
@@ -83,7 +82,7 @@ button:disabled {
   cursor: not-allowed;
 }
 
-/* Result */
+
 #result_container h2 {
   font-size: 1.6rem;
   margin-bottom: 10px;
@@ -97,7 +96,7 @@ button:disabled {
   color: #2575fc;
 }
 
-/* Animation */
+
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(10px); }
   to   { opacity: 1; transform: translateY(0); }
