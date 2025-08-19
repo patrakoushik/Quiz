@@ -1,0 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #412163, #627594 );
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Quiz Container */
+#quiz_container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  /* animation: fadeIn 0.5s ease-in-out; */
+}
+
+/* Hidden Utility */
+.hidden {
+  display: none;
+}
+
+/* Question */
+#question-text {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Choices */
+#choice-list {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+#choice-list li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#choice-list li:hover {
+  background: #e0e0ff;
+  transform: translateY(-2px);
+}
+
+/* Buttons */
+button {
+  background: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  margin-top: 10px;
+  font-size: 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background: #1a5ed8;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* Result */
+#result_container h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+#score {
+  font-size: 1.3rem;
+  margin: 15px 0;
+  font-weight: bold;
+  color: #2575fc;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

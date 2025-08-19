@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+ <link rel="stylesheet" href="quiz.css"> 
+</head>
+<body>
+    <div id="quiz_container">
+        <div id="question_container" class="hidden">
+           <h2 id="question-text"></h2>
+           <ul id="choice-list">
+            <!-- choice will be add dynamically here -->
+           </ul>
+           <button id="next-btn" class="hidden">Next question</button>
+        </div>
+        <div id="result_container" class="hidden"> 
+            <h2>Your score</h2>
+            <p id="score" class="hidden"></p>
+            <p id="message"></p>
+            <button id="restart" class="hidden">Restarrt quiz</button>
+
+        </div>
+        <button id="start-btn">start quiz</button>
+
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
